@@ -1,7 +1,7 @@
 ---
 createdAt: 2026-11-27T07:10:32.447Z
 updatedAt: 2026-11-27T07:51:15.421Z
-lastViewedAt: 2026-11-27T07:14:39.890Z
+lastViewedAt: 2026-11-28T03:31:41.868Z
 field: Dataset
 ---
 # Uniprot
