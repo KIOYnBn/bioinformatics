@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "id": "692407fe-9e39-44dc-b7e4-ae93f64d3ebb",
+  "title": "LABind",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 21,
+  "status": "reading",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-11-30T03:40:45.080Z",
+  "updatedAt": "2026-12-02T07:48:22.033Z",
+  "lastOpenedAt": "2026-12-02T07:48:22.026Z",
+  "lastViewedAt": "2026-12-02T07:48:22.026Z",
+  "pinned": false,
+  "noteName": "LABind.md",
+  "lastPage": 2,
+  "annotations": [
+    {
+      "id": "a-mx2qb6a4-22u4b",
+      "kind": "rect",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.3534540734109602,
+          "y": 0.35944891240698257,
+          "w": 0.6167765892298862,
+          "h": 0.0826650215916101
+        }
+      ],
+      "text": "",
+      "note": "研究背景",
+      "createdAt": "2026-11-30T03:49:10.924Z"
+    },
+    {
+      "id": "a-mx2qc4z5-pv12u",
+      "kind": "rect",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.344166906387149,
+          "y": 0.43717870882894433,
+          "w": 0.6134988435398783,
+          "h": 0.09171294695355875
+        }
+      ],
+      "text": "",
+      "note": "工作及方法",
+      "createdAt": "2026-11-30T03:49:55.889Z"
+    },
+    {
+      "id": "a-mx2qchjf-1jiib",
+      "kind": "rect",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.344166906387149,
+          "y": 0.5247789555902028,
+          "w": 0.6304342172152408,
+          "h": 0.05593256447360806
+        }
+      ],
+      "text": "",
+      "note": "结果",
+      "createdAt": "2026-11-30T03:50:12.171Z"
+    },
+    {
+      "id": "a-mx2qcrtp-jdd5r",
+      "kind": "rect",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.33487976437112515,
+          "y": 0.5782439074789867,
+          "w": 0.6227859855559021,
+          "h": 0.06086775199047656
+        }
+      ],
+      "text": "",
+      "note": "进一步工作",
+      "createdAt": "2026-11-30T03:50:25.501Z"
+    },
+    {
+      "id": "a-mx5tdtfd-ybx6t",
+      "kind": "highlight",
+      "page": 3,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.3227629292928053,
+          "y": 0.8447111656577992,
+          "w": 0.17247862851206608,
+          "h": 0.014980494408852518
+        },
+        {
+          "x": 0.06669543999993158,
+          "y": 0.8606565973614719,
+          "w": 0.42870763762857445,
+          "h": 0.010394617634657655
+        },
+        {
+          "x": 0.06669543999993158,
+          "y": 0.8741514586424816,
+          "w": 0.42853174519947546,
+          "h": 0.010394617634657655
+        },
+        {
+          "x": 0.06669543999993158,
+          "y": 0.8876463059285488,
+          "w": 0.4287288339678105,
+          "h": 0.010394631629600193
+        },
+        {
+          "x": 0.06669543999993158,
+          "y": 0.9012414829578547,
+          "w": 0.4285170193216904,
+          "h": 0.010394617634657655
+        },
+        {
+          "x": 0.06669543999993158,
+          "y": 0.9122953183670298,
+          "w": 0.2583482897677908,
+          "h": 0.014980494408852518
+        }
+      ],
+      "text": "P features, which are then concatenated to form the protein-DSSP embedding. The protein structure is converted into a protein graph through the graph con- verter module, where the node spatial features are angles, distances, and directions derived from atomic coordinates, and the edge spatial features include directions, rotations, and",
+      "note": "",
+      "createdAt": "2026-12-02T07:38:31.609Z"
+    }
+  ],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
